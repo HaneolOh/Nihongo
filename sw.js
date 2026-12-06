@@ -1,6 +1,6 @@
 // 오프라인 지원: 온라인이면 항상 최신 파일을 받아 쓰고(업데이트 즉시 반영),
 // 오프라인이면 마지막으로 받아 둔 파일을 보여줘요.
-const CACHE = 'nihongo-v2';
+const CACHE = 'nihongo-v3';
 const ASSETS = [
   './',
   'index.html',
@@ -9,6 +9,7 @@ const ASSETS = [
   'js/data-words.js',
   'js/data-kanji.js',
   'js/data-phrases.js',
+  'js/data-vocab.js',
   'js/app.js',
   'manifest.webmanifest',
   'icons/icon-192.png',

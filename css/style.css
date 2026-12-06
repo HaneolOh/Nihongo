@@ -329,6 +329,43 @@ a.btn { text-decoration: none; }
 .star svg { width: 22px; height: 22px; stroke: var(--muted); }
 .star.on svg { fill: #e0a526; stroke: #e0a526; }
 
+/* ---------- kana sets ---------- */
+.set-chips { margin-top: 10px; }
+.set-desc { margin-top: 10px; }
+.kana-grid.wide .cell { aspect-ratio: 1.55 / 1; }
+.kana-grid.wide .cell .g { font-size: clamp(22px, 7vw, 30px); }
+.hero .big.two { font-size: 84px; }
+.row-group + .row-group { margin-top: 14px; }
+.row-group .chips { margin-top: 6px; }
+.special h3 { margin: 0; font-size: 16px; }
+.glyph-badge {
+  width: 44px; height: 44px; border-radius: 12px; background: var(--accent-soft); color: var(--accent);
+  display: grid; place-items: center; font-size: 24px; font-weight: 700; flex: none;
+}
+.ex-list .w mark, .pair-btn mark { background: none; color: var(--accent); font-weight: 700; }
+.pair-list { list-style: none; margin: 0; padding: 0; }
+.pair-list li { display: flex; align-items: center; gap: 8px; padding: 6px 0; }
+.pair-btn {
+  flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; cursor: pointer;
+  border: 1.5px solid var(--line); background: var(--surface); border-radius: 12px; padding: 8px 6px;
+}
+.pair-btn .jp { font-size: 20px; }
+.pair-btn small { font-size: 12px; color: var(--muted); font-weight: 600; }
+.pair-btn:active { transform: scale(.97); }
+.vs { color: var(--muted); font-size: 14px; }
+
+/* ---------- vocab ---------- */
+.cat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
+.cat-card { text-decoration: none; color: inherit; padding: 14px; display: block; }
+.cat-card:active { transform: scale(.98); }
+.cat-glyph { font-size: 26px; font-weight: 700; color: var(--accent); line-height: 1; }
+.cat-name { font-weight: 700; margin-top: 8px; }
+.prompt .q-reading { font-size: 18px; color: var(--muted); margin-top: 4px; }
+.prompt .mid.long { font-size: 32px; }
+.prompt .meaning.long { font-size: 24px; line-height: 1.35; }
+.opt .o-sub.jp { font-family: var(--jp); }
+.warn { color: var(--bad); font-weight: 600; }
+
 /* ---------- toast ---------- */
 .toast {
   position: fixed; left: 50%; bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 16px); z-index: 60;
